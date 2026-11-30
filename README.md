@@ -41,7 +41,7 @@ Give Claude (or any MCP client) testing tools that check their work against the 
 
 **And in CI:** the **[k11 Release Gate Action](https://github.com/K11-Software-Solutions/k11techlab-release-gate-action)** posts that verdict on every pull request with one line: `uses: K11-Software-Solutions/k11techlab-release-gate-action@v1`. [See it decide on a live demo](https://github.com/K11-Software-Solutions/k11techlab-release-gate-demo).
 
-**And the book:** [*Release Readiness Agent: Shipping with Evidence*](https://k11-software-solutions.github.io/k11techlab-qa-manual/), the free manual for the whole system, from the first test to a release decision you can defend.
+**And the book:** [*Release Readiness Agent: Shipping with Evidence*](https://k11-software-solutions.github.io/k11techlab-release-readiness-book/), the free manual for the whole system, from the first test to a release decision you can defend.
 
 ## 🧭 Learn AI quality engineering: 10 open labs
 
