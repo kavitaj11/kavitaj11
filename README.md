@@ -115,3 +115,15 @@ Production-style starters with page objects, CI pipelines, reporting and AI-assi
 **If something here saved you time, follow me and star the repo. It helps other engineers find it.**
 
 </div>
+
+## Flagship Repositories
+
+- [K11 Release Readiness Agent](https://github.com/K11-Software-Solutions/k11techlab-release-readiness-agent)
+- [Agentic AI QA System](https://github.com/K11-Software-Solutions/k11techlab-agentic-ai-qa-system)
+- [LLM Eval Agent App](https://github.com/K11-Software-Solutions/llm-eval-agent-app)
+- [Adaptive Test Intelligence](https://github.com/K11-Software-Solutions/adaptive-test-intelligence)
+- [Microservice QA System](https://github.com/K11-Software-Solutions/k11techlab-microservice-qa-system)
+
+### Legacy and Learning Repositories
+
+Legacy and coursework repositories are archived where possible to keep this profile focused on production K11 systems, responsible AI, and leadership outcomes.
